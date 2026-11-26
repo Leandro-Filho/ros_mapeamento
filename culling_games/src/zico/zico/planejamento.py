@@ -57,3 +57,11 @@ def reconstruir(veio_de, alvo):
         posicao = veio_de[posicao]
     rota.reverse()
     return rota
+
+def rota_para_comandos(rota):
+    """Converte posições consecutivas em comandos 'up', 'down', 'left', 'right'."""
+    nomes = {delta: nome for nome, delta in MOVIMENTOS.items()}
+    comandos = []
+    for (l1, c1), (l2, c2) in zip(rota, rota[1:]):
+        comandos.append(nomes[(l2 - l1, c2 - c1)])
+    return comandos
