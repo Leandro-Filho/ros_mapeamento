@@ -26,6 +26,7 @@ setup(
         'console_scripts': [
             'primeiro_no = zico.primeiro_no:main',
             'parte1 = zico.parte1:main',
+            'parte2 = zico.parte2:main',
         ],
     },
     
